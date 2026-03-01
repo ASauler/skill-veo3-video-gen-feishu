@@ -1,6 +1,6 @@
-# 🎬 Video Gen Feishu
+# 🎬 Google Veo 3 Video Gen + Feishu
 
-**AI 视频生成 + 飞书投递 | Google Veo 3 video generation with Feishu delivery for OpenClaw agents**
+**Google Veo 3 AI 视频生成 + 飞书自动投递 | Text-to-video with native audio, auto-delivered via Feishu**
 
 [English](#english) | [中文](#中文)
 
@@ -24,7 +24,7 @@ Generate short videos from text prompts using Google Veo 3, automatically delive
 clawhub install video-gen
 
 # Or clone
-git clone https://github.com/ASauler/skill-video-gen-feishu.git \
+git clone https://github.com/ASauler/skill-veo3-video-gen-feishu.git \
   ~/.openclaw/workspace/skills/video-gen
 ```
 
@@ -87,7 +87,7 @@ generate_video(prompt="A cat playing piano in a jazz bar", aspect_ratio="16:9")
 clawhub install video-gen
 
 # 或直接克隆
-git clone https://github.com/ASauler/skill-video-gen-feishu.git \
+git clone https://github.com/ASauler/skill-veo3-video-gen-feishu.git \
   ~/.openclaw/workspace/skills/video-gen
 ```
 
