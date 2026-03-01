@@ -1,0 +1,14 @@
+{
+  "id": "video-gen",
+  "name": "Video Generation",
+  "description": "Generate videos using Google Veo and send to Feishu chat",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "geminiApiKey": {
+        "type": "string"
+      }
+    }
+  }
+}
